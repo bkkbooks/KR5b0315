@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0315/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0315/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈寶九幽長夜起尸度亡玄章
+  date: '2015-08-29 00:16:14.798016'
+  source:
+    repository: kanripo
+    path: KR5b0315
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0315_000-ZTDZ.yaml, hash: 'sha256:2bd8ad85cac4427993e9a1f879d92c0e06dc06d599658fa6919a45f1f63207dd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0315_000-ZTDZ.markers.yaml, hash: 'sha256:b79428cb29e3205a58833de40044814ad1e35c8c0e4c8c76afc425ad9dcb93bf'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0315_SJB_000-110153a
+    span:
+    - body
+    - 0
+    - 2292
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:3d07ad8556c73f49714d2efdb3232951506259f6c627744ff8dd61627dee3300
